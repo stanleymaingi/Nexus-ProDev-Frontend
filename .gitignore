@@ -1,0 +1,15 @@
+# Node & Vite
+node_modules/
+dist/
+.env
+
+# VS / Visual Studio cache
+.vs/
+*.vsix
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
