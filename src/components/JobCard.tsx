@@ -5,11 +5,11 @@ interface Props {
 }
 
 const JobCard = ({ job }: Props) => (
-    <div className="bg-white p-4 shadow rounded">
-        <h2 className="text-lg font-bold">{job.title}</h2>
-        <p>{job.company}</p>
-        <p>{job.location}</p>
+    <div className="job-card">
+        <h2 className="job-title">{job.title}</h2>
+        <p className="job-company">{job.company}</p>
+        <p className="job-location">{job.location}</p>
     </div>
 );
 
-export default JobCard; // ✅ default export
+export default JobCard;

@@ -91,3 +91,17 @@ Delete:
 App.css
 assets/
 Everything inside App.tsx
+
+
+## File: src/pages/Home.tsx
+Background color
+Grid layout
+Page spacing
+Title styling
+
+## File: src/components/FilterPanel.tsx
+# Edit this file if you want:
+Better dropdown styling
+Spacing between filters
+Rounded inputs
+Hover effects

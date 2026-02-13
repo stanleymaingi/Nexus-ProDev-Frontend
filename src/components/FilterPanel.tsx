@@ -9,28 +9,27 @@ const FilterPanel = () => {
     const { setFilters } = context;
 
     return (
-        <div className="flex flex-wrap gap-4 mb-6">
-            <select className="border-gray-300 rounded-md p-2 bg-white shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <div className="filters-container">
+            <select className="filter-select">
                 <option>All Categories</option>
                 <option>Software</option>
                 <option>Design</option>
             </select>
 
-            <select className="border-gray-300 rounded-md p-2 bg-white shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <select className="filter-select">
                 <option>All Locations</option>
                 <option>Remote</option>
                 <option>Nairobi</option>
                 <option>Mombasa</option>
             </select>
 
-            <select className="border-gray-300 rounded-md p-2 bg-white shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <select className="filter-select">
                 <option>All Levels</option>
                 <option>Entry-Level</option>
                 <option>Mid-Level</option>
                 <option>Senior</option>
             </select>
         </div>
-
     );
 };
 
